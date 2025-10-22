@@ -1,0 +1,25 @@
+/* index.css */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #fafafa;
+  color: #222;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+  margin: 20px auto;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.red {
+  background-color: red;
+}
+
+.blue {
+  background-color: blue;
+}
